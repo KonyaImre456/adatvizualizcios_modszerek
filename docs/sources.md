@@ -1,12 +1,3 @@
-# Adatforrások és letöltési lista
-
-Állapot: ☐ = még nincs letöltve · ☑ = letöltve · ⚠ = elérhetőséget ellenőrizni kell
-
-Minden nyers fájl ide kerül: `data/raw/<forrás>/…` (pl. `data/raw/ga_sos/`, `data/raw/acs/`).
-Letöltéskor jegyezd fel a dátumot az utolsó oszlopba – a forrásmegjelöléshez kell.
-
----
-
 ## 1. Választási eredmények
 
 | ☐ | Mi | Melyik kérdéshez | Hol | Formátum / megjegyzés | Letöltve |
@@ -27,10 +18,6 @@ Letöltéskor jegyezd fel a dátumot az utolsó oszlopba – a forrásmegjelöl�
 | ☐ | **GA SOS – regisztrált választók faji bontásban** | K4 | https://sos.ga.gov/ → Election Data Hub / Voter Registration Stats | ⚠ Ellenőrizni: választásonkénti, megyei, faji bontású **részvételi** adat letölthető-e ingyenesen mindhárom évre (2020-ra biztosan létezett megyei bontás). Ha nem, csak a regisztrációs statisztika marad. | |
 
 ## 3. Társadalmi-gazdasági adatok (ACS – Census API)
-
-Census API-kulcs (ingyenes): https://api.census.gov/data/key_signup.html
-Két letöltés kell mindenből: **ACS 5 éves 2016–2020** és **ACS 5 éves 2020–2024**, **megyei** (Georgia, 159 megye) és **tract** szinten (5 Atlanta-megye: Fulton 121, DeKalb 089, Cobb 067, Gwinnett 135, Clayton 063).
-
 | ☐ | Tábla | Tartalom | Kérdés |
 |---|---|---|---|
 | ☐ | B01003 | Teljes népesség | mind |
@@ -66,13 +53,3 @@ Megjegyzés: az ACS-becslések **hibahatárral (MOE)** jönnek – a tract szint
 | ☐ | **NCHS 2023 Urban-Rural Classification** (6 kategória) | https://www.cdc.gov/nchs/data-analysis-tools/urban-rural.html | A 2023-as séma frissített (2026. szept.) kiadását használd | |
 | ☐ | **Megyehatárok 2020** (cartographic boundary) | https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html → `cb_2020_us_county_500k` | Georgia szűrése: STATEFP = 13 | |
 | ☐ | **Tracthatárok 2020 – Georgia** | ugyanott → `cb_2020_13_tract_500k` | A közös egység az Atlanta-nézetben | |
-
----
-
-## Előkészítési jegyzetek (ide gyűjtsd a döntéseket)
-
-- Közös azonosító: **5 jegyű FIPS** (megye), **11 jegyű GEOID** (tract).
-- Választási versenyek: 2020 elnök · 2022 szenátus (1. forduló, nov. 8.) · 2022 kormányzó · 2024 elnök. A dec. 6-i 2. forduló opcionális.
-- ACS-változások: 2016–2020 vs. 2020–2024 (nem átfedő időszakok).
-- CVAP-párosítás: 2020 ↔ 2016–20, 2022 ↔ 2018–22, 2024 ↔ 2020–24.
-- Atlanta: szavazókör → 2020-as tract, területarányos interpolációval (geopandas), mindhárom évre.
