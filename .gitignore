@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Adatok: a nyers és köztes fájlok nem kerülnek verziókezelésbe
+data/raw/*
+data/interim/*
+!data/raw/.gitkeep
+# Kivétel: ezt a két térképfájlt a dashboard futás közben olvassa
+!data/raw/geo/
+data/raw/geo/*
+!data/raw/geo/cb_2020_us_county_500k.zip
+!data/raw/geo/tl_2023_13_prisecroads.zip
+!data/interim/.gitkeep
+
+# macOS
+.DS_Store
+
+# Titkos kulcsok
+.env
+
+# Nem a projekt része
+_to_delete/
