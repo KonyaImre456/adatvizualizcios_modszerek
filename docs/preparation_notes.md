@@ -52,7 +52,7 @@ Kimenet: `data/processed/atlanta_tracts.parquet` (GeoParquet, geometriával, EPS
 - A megyei táblához képest 2022-ben és 2024-ben ≤ 0,002%; 2020-ban Fultonban −0,17% (újraszámlált vs. első hitelesítés).
 - 100% feletti részvétel: 2020-ban 82, 2022-ben 6, 2024-ben 63 tract (többségük 100–120% között).
 
-## Miért marad 100% feletti részvétel? (védésen érdemes elmondani)
+## Miért marad 100% feletti részvétel? 
 
 1. **CVAP-becslési hiba**: a tract szintű CVAP ACS-mintavételből származik, nagy hibahatárral (MOE).
 2. **Állampolgárság**: a súlyozás a teljes népességgel dolgozik, a nevező viszont csak az állampolgárokat tartalmazza. A sok nem állampolgárt tartalmazó tractok (pl. DeKalb, Clarkston környéke) ezért túl sok szavazatot kapnak – itt fordulnak elő a legnagyobb (130–210%) értékek.
