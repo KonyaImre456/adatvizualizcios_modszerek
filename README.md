@@ -30,13 +30,11 @@ docs/             módszertan, forráslista, védési anyag
 ## Környezet
 
 ```bash
-python3.12 -m venv .venv
-source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-Python 3.12 ajánlott (3.14 alatt a pandas natív moduljai összeomlottak).
+Python 3.12 ajánlott
 
 ## Futtatás
 
