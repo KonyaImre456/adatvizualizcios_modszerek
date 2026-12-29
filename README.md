@@ -1,4 +1,4 @@
-# Georgia választási változásai 2020–2024 és a társadalmi-gazdasági mutatók
+# Georgia választási változásai 2020–2024 között és a társadalmi-gazdasági mutatók
 
 Interaktív adatvizualizációs dashboard az *Adatvizualizációs módszerek* tárgy projektfeladatához.
 
